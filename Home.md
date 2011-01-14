@@ -13,5 +13,5 @@ Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and us
 
 ## Downloads:
 
-* 0.5.2: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.1/jackson-xml-databind-0.5.2.jar]]
+* 0.5.2: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.2/jackson-xml-databind-0.5.2.jar]]
 * 0.5.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.0/jackson-xml-databind-0.5.0.jar]]
