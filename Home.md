@@ -8,10 +8,10 @@ Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and us
 
 ## Documentation:
 
+* 0.5.3: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/0.5.3/]]
 * 0.5.2: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/0.5.2/]]
-* 0.5.0: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/0.5.0/]]
 
 ## Downloads:
 
+* 0.5.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.3/jackson-xml-databind-0.5.3.jar]]
 * 0.5.2: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.2/jackson-xml-databind-0.5.2.jar]]
-* 0.5.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.0/jackson-xml-databind-0.5.0.jar]]
