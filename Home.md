@@ -4,7 +4,15 @@ This is the home page for "jackson-xml-databind" project. The main deliverable o
 
 ## Basic usage:
 
-Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and using it just like standard Jackson 'ObjectMapper' -- the difference being that instead of JSON, external data format is XML. For most usage that is all there is!
+Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and using it just like standard Jackson 'ObjectMapper' -- the difference being that instead of JSON, external data format is XML. That is:
+
+    import com.fasterxml.jackson.xml.XmlMapper;
+
+    ObjectMapper mapper = new XmlMapper();
+
+For most usage that is all there is!
+
+Note that underlying `JsonParser` and `JsonGenerator` instances are specific subtypes as well (`FromXmlParser`, `ToXmlGenerator`), but usually you don't have to worry about this.
 
 ## Documentation:
 
