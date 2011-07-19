@@ -22,4 +22,5 @@ Note that underlying `JsonParser` and `JsonGenerator` instances are specific sub
 ## Downloads:
 
 * 0.6.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.6.1/jackson-xml-databind-0.6.1.jar]]
+* 0.6.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.6.0/jackson-xml-databind-0.6.0.jar]]
 * 0.5.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.3/jackson-xml-databind-0.5.3.jar]]
