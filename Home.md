@@ -16,11 +16,8 @@ Note that underlying `JsonParser` and `JsonGenerator` instances are specific sub
 
 ## Documentation:
 
-* 0.6.1: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/0.6.1/]]
-* 0.5.3: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/0.5.3/]]
+* 2.0.0: [[JavaDoc | http://fasterxml.github.com/jackson-xml-databind/javadoc/2.0.0/]]
 
 ## Downloads:
 
-* 0.6.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.6.1/jackson-xml-databind-0.6.1.jar]]
-* 0.6.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.6.0/jackson-xml-databind-0.6.0.jar]]
-* 0.5.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson-xml-databind/0.5.3/jackson-xml-databind-0.5.3.jar]]
+* 2.0.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/jackson-dataformat/jackson-dataformat-xml/2.0.0/jackson-dataformat-xml-2.0.0.jar]]
