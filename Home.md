@@ -24,4 +24,4 @@ Javadocs:
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.0.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/jackson-dataformat/jackson-dataformat-xml/2.0.1/jackson-dataformat-xml-2.0.1.jar]]
+* 2.0.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.1/jackson-dataformat-xml-2.0.1.jar]]
