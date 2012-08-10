@@ -18,10 +18,10 @@ Note that underlying `JsonParser` and `JsonGenerator` instances are specific sub
 
 Javadocs:
 
-* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.2/]]
+* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.4/]]
 
 ## Downloads:
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.0.2: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.2/jackson-dataformat-xml-2.0.2.jar]]
+* 2.0.4: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.4/jackson-dataformat-xml-2.0.4.jar]]
