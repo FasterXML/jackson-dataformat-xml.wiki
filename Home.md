@@ -12,16 +12,25 @@ Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and us
 
 For most usage that is all there is!
 
+One alternative is that if you need to change some configuration, you may need to first configure module, then construct mapper:
+
+    JacksonXmlModule module = new JacksonXmlModule();
+    // to default to using "unwrapped" Lists:
+    module.setDefaultUseWrapper(false);
+    XmlMapper xmlMapper = new XmlMapper(module);
+
 Note that underlying `JsonParser` and `JsonGenerator` instances are specific subtypes as well (`FromXmlParser`, `ToXmlGenerator`), but usually you don't have to worry about this.
 
 ## Documentation:
 
-Javadocs:
+### Javadocs
 
+* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.1.0/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.5/]]
 
 ## Downloads:
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.5/jackson-dataformat-xml-2.0.5.jar]] (released 05-Sep-2012)
+* 2.1.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.1.0/jackson-dataformat-xml-2.1.0.jar]] (08-Oct-2012)
+* 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.5/jackson-dataformat-xml-2.0.5.jar]] (05-Sep-2012)
