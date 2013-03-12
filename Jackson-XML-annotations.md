@@ -2,7 +2,13 @@
 
 ### @JacksonXmlElementWrapper
 
-Allows specifying XML element to use for wrapping List and Map properties
+Allows specifying XML element to use for wrapping List and Map properties; or disabling use (with 'useWrapping' set to false).
+
+Properties:
+
+ * `namespace` (default: ""_: Which XML namespace to use for wrapper element (defaults to: "")
+ * `localName`: Local name for wrapper element
+ * `useWrapping` (default:true) Whether to use wrapper element or not: by specifying 'false' one can disable use 
 
 ### @JacksonXmlProperty
 
