@@ -1,6 +1,6 @@
-h2. Additional XML-specific annotations
+h1. Additional XML-specific annotations
 
-h3. @JacksonXmlElementWrapper
+h2. @JacksonXmlElementWrapper
 
 Allows specifying XML element to use for wrapping List and Map properties
 
