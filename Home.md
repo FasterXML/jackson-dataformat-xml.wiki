@@ -39,8 +39,8 @@ Note that underlying `JsonParser` and `JsonGenerator` instances are specific sub
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.4.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.4.0/jackson-dataformat-xml-2.4.0.jar]] (02-Jun-2014)
-* 2.3.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.3.3/jackson-dataformat-xml-2.3.3.jar]] (10-Apr-2014)
+* 2.4.1: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.4.1/jackson-dataformat-xml-2.4.1.jar]] (17-Jun-2014)
+* 2.3.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.3.3/jackson-dataformat-xml-2.3.4.jar]] (10-Apr-2014)
 * 2.2.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.2.3/jackson-dataformat-xml-2.2.3.jar]] (22-Apr-2013)
 * 2.1.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.1.3/jackson-dataformat-xml-2.1.3.jar]] (19-Jan-2013)
 * 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.5/jackson-dataformat-xml-2.0.5.jar]] (05-Sep-2012)
