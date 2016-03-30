@@ -56,8 +56,10 @@ Note: only needed if using a build system that requires local jars; otherwise yo
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 
-    <snapshotRepository>
-      <id>sonatype-nexus-snapshots</id>
-      <name>Sonatype Nexus Snapshots</name>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-    </snapshotRepository>
+```xml
+<snapshotRepository>
+   <id>sonatype-nexus-snapshots</id>
+   <name>Sonatype Nexus Snapshots</name>
+   <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</snapshotRepository>
+```
