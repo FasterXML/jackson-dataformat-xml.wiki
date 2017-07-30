@@ -36,7 +36,7 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
-* [[2.9 (pr1) | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.9.pr1/]]
+* [2.9](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.9/)
 * [[2.8 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.8/]]
 * [[2.7 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/]]
@@ -51,6 +51,8 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
+* 2.9.0 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.9.0/jackson-dataformat-xml-2.9.0.jar) (30-Jul-2017)
+* 2.8.9 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.8.9/jackson-dataformat-xml-2.8.9.jar) (12-Jun-2017)
 * 2.7.5 [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.5/jackson-dataformat-xml-2.7.5.jar]] (11-Jun-2016)
 * 2.6.6 [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.6.6/jackson-dataformat-xml-2.6.6.jar]] (10-Jun-2015)
 * 2.5.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.5.5/jackson-dataformat-xml-2.5.5.jar]] (07-Dec-2015)
