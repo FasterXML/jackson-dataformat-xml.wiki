@@ -36,11 +36,12 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
+* [2.10](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.9/)
-* [[2.8 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.8/]]
-* [[2.7 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/]]
-* [[2.6 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/]]
-* [[2.5 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.5/]]
+* [2.8](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.8/)
+* [2.7](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/)
+* [2.6](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/)
+* [2.5](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.5/)
 * [[2.4 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.4.0/]]
 * [[2.3 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.3.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.2.0/]]
@@ -51,16 +52,10 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.9.0 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.9.0/jackson-dataformat-xml-2.9.0.jar) (30-Jul-2017)
+* 2.10.0 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.10.0/jackson-dataformat-xml-2.10.0.jar) (26-Sep-2019)
+* 2.9.10 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.9.10/jackson-dataformat-xml-2.9.10.jar) (September 2019)
 * 2.8.9 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.8.9/jackson-dataformat-xml-2.8.9.jar) (12-Jun-2017)
 * 2.7.5 [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.7.5/jackson-dataformat-xml-2.7.5.jar]] (11-Jun-2016)
-* 2.6.6 [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.6.6/jackson-dataformat-xml-2.6.6.jar]] (10-Jun-2015)
-* 2.5.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.5.5/jackson-dataformat-xml-2.5.5.jar]] (07-Dec-2015)
-* 2.4.6: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.4.6/jackson-dataformat-xml-2.4.6.jar]] (23-Apr-2015)
-* 2.3.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.3.5/jackson-dataformat-xml-2.3.5.jar]] (13-Jan-2015)
-* 2.2.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.2.3/jackson-dataformat-xml-2.2.3.jar]] (22-Apr-2013)
-* 2.1.3: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.1.3/jackson-dataformat-xml-2.1.3.jar]] (19-Jan-2013)
-* 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.0.5/jackson-dataformat-xml-2.0.5.jar]] (05-Sep-2012)
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 
