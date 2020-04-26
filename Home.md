@@ -41,7 +41,7 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 * [2.9](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.9/)
 * [2.8](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.8/)
 * Older
-    * [2.7](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/) | [2.6](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/) | [2.5](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.5/) | 2.4](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.4.0/) | [2.3](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.3.0/) | [2.2](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.2.0/) | [2.1](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.1.1/) | [2.0](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.5/)
+    * [2.7](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/) | [2.6](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/) | [2.5](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.5/) | [2.4](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.4.0/) | [2.3](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.3.0/) | [2.2](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.2.0/) | [2.1](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.1.1/) | [2.0](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.5/)
 
 ## Downloads
 
