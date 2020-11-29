@@ -1,6 +1,6 @@
 # Home: Jackson XML databind Wiki
 
-This is the home page for "jackson-xml-databind" project. The main deliverable of the project is a jar that contains extension to [[Jackson | http://wiki.fasterxml.com/JacksonHome]] JSON library, to extend it so that it can bind XML to POJOs (and vice versa), instead of using JSON.
+This is the home page for "jackson-xml-databind" project. The main deliverable of the project is a jar that contains extension to [Jackson](https://github.com/FasterXML/jackson) JSON library, to extend it so that it can bind XML to POJOs (and vice versa), instead of using JSON.
 
 ## Basic usage
 
@@ -9,6 +9,12 @@ Intended usage is by instantiating 'com.fasterxml.jackson.xml.XmlMapper', and us
 ```java
 import com.fasterxml.jackson.xml.XmlMapper;
 
+// with Jackson 2.10 and later
+ObjectMapper mapper = XmlMapper.builder()
+    // possible configuration changes
+    .build();
+
+// or, with Jackson versions before 2.10 (also exists for later versions)
 ObjectMapper mapper = new XmlMapper();
 ```
 
@@ -20,7 +26,8 @@ One alternative is that if you need to change some configuration, you may need t
 JacksonXmlModule module = new JacksonXmlModule();
 // to default to using "unwrapped" Lists:
 module.setDefaultUseWrapper(false);
-XmlMapper xmlMapper = new XmlMapper(module);
+XmlMapper xmlMapper = XmlMapper.builder(module)
+    .build();
 ```
 
 Note that underlying `JsonParser` and `JsonGenerator` instances are specific subtypes as well (`FromXmlParser`, `ToXmlGenerator`), but usually you don't have to worry about this.
