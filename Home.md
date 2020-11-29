@@ -36,6 +36,7 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
+* [2.12](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.12/)
 * [2.11](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.11/)
 * [2.10](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.9/)
@@ -43,15 +44,9 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 * Older
     * [2.7](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.7/) | [2.6](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.6/) | [2.5](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.5/) | [2.4](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.4.0/) | [2.3](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.3.0/) | [2.2](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.2.0/) | [2.1](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.1.1/) | [2.0](http://FasterXML.github.com/jackson-dataformat-xml/javadoc/2.0.5/)
 
-## Downloads
+## Snapshots
 
-Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
-
-* 2.11.0 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.11.0/jackson-dataformat-xml-2.11.0.jar)
-* 2.10.3 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.10.3/jackson-dataformat-xml-2.10.3.jar)
-* 2.9.10 [jar](http://repo2.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.9.10/jackson-dataformat-xml-2.9.10.jar)
-
-Snapshots can be found from Sonatype Maven Snapshot repository:
+Snapshot builds can be found from Sonatype Maven Snapshot repository:
 
 ```xml
 <snapshotRepository>
