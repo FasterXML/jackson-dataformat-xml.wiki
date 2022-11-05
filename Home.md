@@ -43,6 +43,7 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ### Javadocs
 
+* [2.14](http://FasterXML.github.io/jackson-dataformat-xml/javadoc/2.14/)
 * [2.13](http://FasterXML.github.io/jackson-dataformat-xml/javadoc/2.13/)
 * [2.12](http://FasterXML.github.io/jackson-dataformat-xml/javadoc/2.12/)
 * [2.11](http://FasterXML.github.io/jackson-dataformat-xml/javadoc/2.11/)
