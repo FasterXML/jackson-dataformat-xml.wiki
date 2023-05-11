@@ -32,6 +32,14 @@ XmlMapper xmlMapper = XmlMapper.builder(module)
 
 Note that underlying `JsonParser` and `JsonGenerator` instances are specific subtypes as well (`FromXmlParser`, `ToXmlGenerator`), but usually you don't have to worry about this.
 
+When writing XML, you might want to pretty print the XML using the [DefaultXmlPrettyPrinter](https://javadoc.io/static/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.15.0/com/fasterxml/jackson/dataformat/xml/util/DefaultXmlPrettyPrinter.html).
+
+```java
+DefaultXmlPrettyPrinter xmlPrettyPrinter = new DefaultXmlPrettyPrinter();
+// you can then configure the settings on the xmlPrettyPrinter instance
+xmlMapper.setDefaultPrettyPrinter(xmlPrettyPrinter);
+```
+
 ## Licensing
 
 Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt) like all official Jackson components.
