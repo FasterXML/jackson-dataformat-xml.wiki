@@ -32,7 +32,16 @@ XmlMapper xmlMapper = XmlMapper.builder(module)
 
 Note that underlying `JsonParser` and `JsonGenerator` instances are specific subtypes as well (`FromXmlParser`, `ToXmlGenerator`), but usually you don't have to worry about this.
 
-When writing XML, you might want to pretty print the XML using the [DefaultXmlPrettyPrinter](https://javadoc.io/static/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.15.0/com/fasterxml/jackson/dataformat/xml/util/DefaultXmlPrettyPrinter.html).
+### Usage: pretty-printing
+
+Although basic pretty-printing using like this works fine with XML:
+
+```java
+String doc = mapper.writerWithDefaultPrettyPrinter().writeValue(value);
+```
+
+you may want to use specifically configured pretty-printer. XML module requires specific `PrettyPrinter` subtype (`XmlPrettyPrinter`); used of standard JSON-based `DefaultPrettyPrinter` does not work.
+So when writing XML, you need to pretty print the XML using the [DefaultXmlPrettyPrinter](https://javadoc.io/static/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.15.0/com/fasterxml/jackson/dataformat/xml/util/DefaultXmlPrettyPrinter.html).
 
 ```java
 DefaultXmlPrettyPrinter xmlPrettyPrinter = new DefaultXmlPrettyPrinter();
